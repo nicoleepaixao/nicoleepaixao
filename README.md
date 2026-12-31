@@ -1,27 +1,13 @@
 ### Hi, I'm Nicole 👋
 
-**Cloud Operations Coordinator · Senior SRE & Platform Engineer** · São Paulo
+**Senior Site Reliability & Platform Engineer** · São Paulo
 
-I keep production running and cloud bills honest. When both go wrong at once, I stay calm, decide what comes first and ship.
+I make systems boring so life doesn't have to be. By day I keep AWS and Kubernetes running, cloud bills honest and my head cool when production isn't.
 
-#### In numbers
+Off call, I cook, read, and take apart books and poems to see why they stay with me. That's going into a blog, coming soon at **nicoleinfo.com**.
 
-**100+** AWS accounts · **35–65%** cloud cost cuts · **70%** faster deployments
+I also love to travel. I love it enough that planning trips turned into code: [**Gloria Maria**](https://github.com/nicoleepaixao/ai-skills-public/tree/main/skills/gloria-maria), my AI travel agent.
 
-#### Selected work
+`AWS` · `Kubernetes` · `Terraform` · `FinOps` · `Security` · `AI agents`
 
-| Project | What it solves |
-|---|---|
-| [Network inspection hub](https://github.com/nicoleepaixao/aws-network-firewall-inspection) | One place to inspect traffic leaving many VPCs |
-| [DevSecOps pipeline](https://github.com/nicoleepaixao/cicd-devsecops-pipeline) | Eleven security gates before anything ships |
-| [SCP library](https://github.com/nicoleepaixao/aws-scp-advanced-library) | 24 tested guardrails for AWS Organizations |
-| [Error budget automation](https://github.com/nicoleepaixao/sre-error-budget-automation) | Ship or stabilize, decided with numbers |
-| [AI skills](https://github.com/nicoleepaixao/ai-skills-public) | How I work with AI agents |
-
-#### Toolbox
-
-`AWS` `Kubernetes` `Terraform` `ArgoCD` `GitHub Actions` `Prometheus`
-
----
-
-[nicloud.me](https://nicloud.me) · [LinkedIn](https://www.linkedin.com/in/nicolepaixao)
+[nicloud.me](https://nicloud.me) · [AI skills](https://github.com/nicoleepaixao/ai-skills-public) · [LinkedIn](https://www.linkedin.com/in/nicolepaixao)
