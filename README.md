@@ -2,11 +2,11 @@
 
 **Senior Site Reliability & Platform Engineer** · São Paulo
 
-I make systems boring so life doesn't have to be. By day I keep AWS and Kubernetes running, cloud bills honest and my head cool when production isn't.
+By day I put out fires in production: AWS, Kubernetes, incidents, and cloud bills that need the truth told to them.
 
-Off call, I cook, read, and take apart books and poems to see why they stay with me. That's going into a blog, coming soon at **nicoleinfo.com**.
+By night the only fire I want is a low one. **Fogo Baixo** (*low heat*) is my upcoming blog about cooking, books, poetry and travel, coming soon at [**nicloud.me/fogobaixo**](https://nicloud.me/fogobaixo/). Some things should never be rushed.
 
-I also love to travel. I love it enough that planning trips turned into code: [**Gloria Maria**](https://github.com/nicoleepaixao/ai-skills-public/tree/main/skills/gloria-maria), my AI travel agent.
+I love to travel enough that planning trips turned into code: [**Gloria Maria**](https://github.com/nicoleepaixao/ai-skills-public/tree/main/skills/gloria-maria), my AI travel agent.
 
 `AWS` · `Kubernetes` · `Terraform` · `FinOps` · `Security` · `AI agents`
 
