@@ -1,5 +1,3 @@
-### Senior Site Reliability & Platform Engineer · São Paulo
-
 **I put out fires for a living, and keep a low one going for joy.**
 
 **In production**, I find the fire, contain it and write down why it started, so it doesn't come back. AWS, Kubernetes, security and cloud costs.
