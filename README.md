@@ -1,13 +1,11 @@
-### Hi, I'm Nicole 👋
+### Senior Site Reliability & Platform Engineer · São Paulo
 
-**Senior Site Reliability & Platform Engineer** · São Paulo
+**I put out fires for a living, and keep a low one going for joy.**
 
-By day I put out fires in production: AWS, Kubernetes, incidents, and cloud bills that need the truth told to them.
+**In production**, I find the fire, contain it and write down why it started, so it doesn't come back. AWS, Kubernetes, security and cloud costs.
 
-By night the only fire I want is a low one. **Fogo Baixo** (*low heat*) is my upcoming blog about cooking, books, poetry and travel, coming soon at [**nicloud.me/fogobaixo**](https://nicloud.me/fogobaixo/). Some things should never be rushed.
+**Off call**, I do the opposite: I light it low and take my time. That's [**Fogo Baixo**](https://nicloud.me/fogobaixo/), my upcoming blog on cooking, books, poetry and travel.
 
-I love to travel enough that planning trips turned into code: [**Gloria Maria**](https://github.com/nicoleepaixao/ai-skills-public/tree/main/skills/gloria-maria), my AI travel agent.
+**In between**, I automate what I love. Trip planning became [**Gloria Maria**](https://github.com/nicoleepaixao/ai-skills-public/tree/main/skills/gloria-maria), my AI travel agent. The way I work with AI became [**a set of skills**](https://github.com/nicoleepaixao/ai-skills-public).
 
-`AWS` · `Kubernetes` · `Terraform` · `FinOps` · `Security` · `AI agents`
-
-[nicloud.me](https://nicloud.me) · [AI skills](https://github.com/nicoleepaixao/ai-skills-public) · [LinkedIn](https://www.linkedin.com/in/nicolepaixao)
+[nicloud.me](https://nicloud.me) · [LinkedIn](https://www.linkedin.com/in/nicolepaixao)
