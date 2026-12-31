@@ -1,3 +1,9 @@
-[![nicloud.me](https://img.shields.io/badge/nicloud.me-DCE21B?style=flat-square&logo=googlechrome&logoColor=15170A&labelColor=DCE21B)](https://nicloud.me)
+### Hi, I'm Nicole.
 
-<samp>Staff Platform Engineer based in São Paulo. Everything I build and write lives at <b><a href="https://nicloud.me">nicloud.me</a></b>.</samp>
+Senior SRE & Platform Engineer in São Paulo. I keep production running, cloud bills honest and calm in the room when both go wrong.
+
+Priorities change. I adapt, decide what comes first and ship.
+
+`AWS` · `Kubernetes` · `Terraform` · `Security` · `FinOps` · `AI agents`
+
+[nicloud.me](https://nicloud.me) · [AI skills](https://github.com/nicoleepaixao/ai-skills-public) · [LinkedIn](https://www.linkedin.com/in/nicolepaixao)
